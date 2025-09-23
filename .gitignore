@@ -1,0 +1,49 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+db.sqlite3
+media/
+
+# Static
+staticfiles/
+static_root/
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing/coverage
+htmlcov/
+.tox/
+.coverage
+coverage.xml
+*.cover
+.cache
+
+# Build
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
